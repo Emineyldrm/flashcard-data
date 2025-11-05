@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Mobil Geliştirme",
+    "topics": [
+      {
+        "id": 1,
+        "collectionId": 1,
+        "ad": "Android Temelleri",
+        "sorular": [
+          {
+            "id": 1,
+            "topicId": 1,
+            "soru": "Android nedir?",
+            "cevap": "Google tarafından geliştirilen mobil işletim sistemidir."
+          },
+          {
+            "id": 2,
+            "topicId": 1,
+            "soru": "Activity nedir?",
+            "cevap": "Bir ekranı temsil eden temel bileşendir."
+          },
+          {
+            "id": 3,
+            "topicId": 1,
+            "soru": "Fragment nedir?",
+            "cevap": "Activity içinde tekrar kullanılabilir UI parçasıdır."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "collectionId": 1,
+        "ad": "Kotlin Temelleri",
+        "sorular": [
+          {
+            "id": 4,
+            "topicId": 2,
+            "soru": "Kotlin nedir?",
+            "cevap": "JVM üzerinde çalışan modern programlama dilidir."
+          },
+          {
+            "id": 5,
+            "topicId": 2,
+            "soru": "Null Safety ne işe yarar?",
+            "cevap": "NullPointerException'ları azaltmaya yardımcı olur."
+          },
+          {
+            "id": 6,
+            "topicId": 2,
+            "soru": "Data class ne işe yarar?",
+            "cevap": "Veri tutmak için otomatik equals/hashCode/toString sağlayan sınıflardır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Genel Kültür",
+    "topics": [
+      {
+        "id": 3,
+        "collectionId": 2,
+        "ad": "Coğrafya",
+        "sorular": [
+          {
+            "id": 7,
+            "topicId": 3,
+            "soru": "Türkiye'nin başkenti neresidir?",
+            "cevap": "Ankara"
+          },
+          {
+            "id": 8,
+            "topicId": 3,
+            "soru": "En uzun nehir hangisidir?",
+            "cevap": "Kızılırmak"
+          },
+          {
+            "id": 9,
+            "topicId": 3,
+            "soru": "İstanbul hangi iki kıtayı bağlar?",
+            "cevap": "Asya ve Avrupa"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "collectionId": 2,
+        "ad": "Tarih",
+        "sorular": [
+          {
+            "id": 10,
+            "topicId": 4,
+            "soru": "Türkiye Cumhuriyeti ne zaman kuruldu?",
+            "cevap": "29 Ekim 1923"
+          },
+          {
+            "id": 11,
+            "topicId": 4,
+            "soru": "Lozan Antlaşması hangi yılda imzalandı?",
+            "cevap": "1923"
+          },
+          {
+            "id": 12,
+            "topicId": 4,
+            "soru": "İlk TBMM nerede açıldı?",
+            "cevap": "Ankara"
+          }
+        ]
+      }
+    ]
+  }
+]
